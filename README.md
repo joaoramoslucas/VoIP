@@ -2,7 +2,7 @@
 
 Aplicação experimental de telefonia IP com React Native e TypeScript, voltada à integração do protocolo SIP com código nativo Android.
 
-**Status:** em desenvolvimento. A tela de diagnóstico é o fluxo ativo; a operação ponta a ponta das chamadas ainda precisa ser validada.
+**Status:** em desenvolvimento. A tela de diagnóstico é o fluxo ativo. Durante o desenvolvimento, o autor relata ter validado chamadas de saída e recebimento de chamadas com o aplicativo aberto, em foreground e encerrado. Esses cenários não foram reexecutados nesta revisão.
 
 ## Funcionalidades
 
@@ -72,7 +72,7 @@ Os comandos estão configurados no projeto; os resultados dos testes não foram 
 
 ## Limitações e próximos passos
 
-- Validar registro, chamadas e áudio em um servidor SIP de teste.
+- Revalidar registro, chamadas e áudio, incluindo recebimento com o aplicativo encerrado, em um servidor SIP de teste.
 - Unificar as interfaces nativas `SipNative` e `SipNativeModule`.
 - Integrar o fluxo de navegação de login, discagem e chamada à inicialização.
 - Validar atendimento, recusa e controles de áudio no código nativo.
